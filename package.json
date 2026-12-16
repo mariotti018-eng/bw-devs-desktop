@@ -1,5 +1,5 @@
 {
-  "name": "bw-devs-desktop",
+  "name": "bwd",
   "version": "1.0.0",
   "description": "An Electron application with React",
   "main": "./out/main/index.js",
@@ -40,5 +40,13 @@
     "tailwindcss": "^4.3.5",
     "vite": "^8.3.4"
   },
-  "productName": "BW Devs"
+  "productName": "BWD",
+  "build": {
+    "appId": "com.bwdevs.bwd",
+    "productName": "BWD",
+    "win": {
+      "target": "nsis",
+      "icon": "build/icon.png"
+    }
+  }
 }

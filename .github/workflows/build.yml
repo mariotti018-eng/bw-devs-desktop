@@ -1,4 +1,4 @@
-name: Gerar Instalador Windows
+name: Gerar Instalador BWD
 on: [push]
 jobs:
   build:
@@ -9,8 +9,10 @@ jobs:
         with:
           node-version: 20
       - run: npm install
+      - run: npx --yes sharp-cli -i build/icon.svg -o build/icon.png resize 512 512
+      - run: cp build/icon.png resources/icon.png
       - run: npm run build:win
       - uses: actions/upload-artifact@v4
         with:
-          name: BW-Devs-Instalador
+          name: BWD-Instalador
           path: dist/*.exe
