@@ -112,7 +112,7 @@ export default function App() {
   const enviarWhatsApp = (os) => {
     const num = (os.telefone || '').replace(/\D/g, '')
     const texto = `*BWD - Bossoni Auto Center*%0AOlá *${os.cliente}*! Segue o resumo da sua Ordem de Serviço *#${os.id}*:%0A🚗 *Veículo:* ${os.veiculo} (${os.placa})%0A🔧 *Serviço:* ${os.servico}%0A📦 *Peças:* ${os.pecas || 'Nenhuma'}%0A💰 *Valor Total:* R$ ${Number(os.valor).toFixed(2)}%0A📌 *Status:* ${os.status}`
-    window.open(`https://wa.me/55${num}?text=${texto}`, '_blank')
+    window.open(`https://wa.me{num}?text=${texto}`, "_blank", "noopener,noreferrer")
   }
 
   const baixarBackup = () => {
@@ -131,7 +131,7 @@ export default function App() {
   const lucroLiquido = totalEntradas - totalDespesas
   const emAndamento = ordens.filter(o => o.status !== 'Concluída').length
   const estoqueBaixo = estoque.filter(p => p.qtd <= p.minimo)
-  const clienteDestaque = clientes[0]
+  const clienteDestaque = clientes[0] || { nome: "Sem clientes", telefone: "", desde: "Hoje", visitas: 0, totalGasto: 0 }
   const totalAlertas = estoqueBaixo.length + ordens.filter(o => o.status === 'Aguardando peças').length
 
   const ordensFiltradas = ordens.filter(o =>
