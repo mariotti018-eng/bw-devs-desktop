@@ -45,8 +45,7 @@
     "appId": "com.bwdevs.bwd",
     "productName": "BWD",
     "win": {
-      "target": "nsis",
-      "icon": "build/icon.png"
+      "target": "nsis"
     }
   }
 }
