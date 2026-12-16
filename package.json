@@ -25,6 +25,7 @@
   "devDependencies": {
     "@electron-toolkit/eslint-config": "^3.0.0",
     "@electron-toolkit/eslint-config-prettier": "^3.0.1",
+    "@tailwindcss/vite": "^4.3.5",
     "@vitejs/plugin-react": "^6.1.2",
     "electron": "^44.7.2",
     "electron-builder": "^26.15.3",
@@ -36,6 +37,7 @@
     "prettier": "^3.9.10",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
+    "tailwindcss": "^4.3.5",
     "vite": "^8.3.4"
   },
   "productName": "BW Devs"
